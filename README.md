@@ -1,5 +1,3 @@
-# graphSciencesV1 Toolkit Documentation
-
 ## Overview
 
 `graphSciencesV1` toolkit is a collection of user-friendly functions for creating, learning, and analyzing Bayesian Networks. The toolkit is designed to provide a complete and intuitive workflow for common tasks in probabilistic graphical models.
